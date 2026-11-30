@@ -1,0 +1,27 @@
+/* Les 24 phrases-indices (une par jour, dans l'ordre). Remplace les placeholders par tes textes. */
+window.PHRASES = [
+  "Phrase du jour 1",
+  "Phrase du jour 2",
+  "Phrase du jour 3",
+  "Phrase du jour 4",
+  "Phrase du jour 5",
+  "Phrase du jour 6",
+  "Phrase du jour 7",
+  "Phrase du jour 8",
+  "Phrase du jour 9",
+  "Phrase du jour 10",
+  "Phrase du jour 11",
+  "Phrase du jour 12",
+  "Phrase du jour 13",
+  "Phrase du jour 14",
+  "Phrase du jour 15",
+  "Phrase du jour 16",
+  "Phrase du jour 17",
+  "Phrase du jour 18",
+  "Phrase du jour 19",
+  "Phrase du jour 20",
+  "Phrase du jour 21",
+  "Phrase du jour 22",
+  "Phrase du jour 23",
+  "Phrase du jour 24"
+];

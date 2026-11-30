@@ -53,6 +53,16 @@
     idx = U.daysBetween(C.debutAvent, U.now()) + 1;
     currentDay = Math.max(0, Math.min(24, idx));
     today = (idx >= 1 && idx <= 24) ? idx : 0;
+    /* jours ouverts en avance (ex. le cadeau du 1 offert le 30 novembre) */
+    var early = C.ouverturesAnticipees || {};
+    for (var k in early) {
+      if (!early.hasOwnProperty(k)) continue;
+      var d = parseInt(k, 10);
+      if (d >= 1 && d <= 24 && d > currentDay && U.daysBetween(early[k], U.now()) >= 0) {
+        currentDay = d;
+        if (d > today) today = d;
+      }
+    }
     if (testMode === 'all') { currentDay = 24; today = 0; }
   }
   function stateOf(n) {

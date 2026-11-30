@@ -10,6 +10,10 @@ window.CONFIG = {
   dateNoel: '2026-12-25',     // pour le compteur
   coupleDepuis: '2026-07-08', // mise en couple (Le Mamba, Lille)
 
+  /* Ouvertures en avance : { jour: 'date à partir de laquelle il s'ouvre' }.
+     Les autres jours ne bougent pas. (Ouvrir un jour en avance ouvre aussi ceux d'avant.) */
+  ouverturesAnticipees: { 1: '2026-11-30' },
+
   /* ---------- Photos (remplace les fichiers, garde les noms) ---------- */
   photos: {
     photo1: 'assets/photos/photo1.jpg',   // memory + taquin
@@ -65,11 +69,11 @@ window.CONFIG = {
     { label: 'Le jour de notre départ pour Budapest (en novembre)', valeur: 27, max: 31 }
   ],
 
-  /* ---------- Photo mystère (jour 21) : À MODIFIER avec le vrai lieu de photo3 ---------- */
+  /* ---------- Photo mystère (jour 21) : photo3 = selfie à Budapest (colline Gellért, vue sur le Danube) ---------- */
   devinePhoto: {
     question: 'Où cette photo a-t-elle été prise ?',
-    bonne: 'Séville',
-    fausses: ['Lille', 'Budapest', 'La Crète']
+    bonne: 'Budapest',
+    fausses: ['Prague', 'Vienne', 'Séville']
   },
 
   /* ---------- Message du grand final (jour 24) ---------- */
